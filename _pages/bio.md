@@ -5,6 +5,7 @@ description: Frances Pinnock - Biography
 ---    
 <br/>  
 <br/>  
+Frances Pinnock (b. 1990, Bristol, UK) Lives and works in London, UK  
 <br/>  
 <br/>  
 Current & Forthcoming  
